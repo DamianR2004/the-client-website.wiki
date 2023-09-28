@@ -1,0 +1,3 @@
+Hier heb ik mijn link van het trello bord. Ik doe deze opdracht individueel maar toch heb ik een trello bord aangemaakt. Dit heb ik gedaan omdat ik dan mijzelf er aan kan herinneren wat ik heb gedaan en wat ik moet doen. Ik heb aan het begin van de week wat kaartjes toegevoegd en deze kan ik altijd nog aanpassen mocht het nodig zijn.
+
+[Trello bord](https://trello.com/b/ia09oYMB/funda-project-sprint-1)
