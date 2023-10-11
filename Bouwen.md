@@ -1,3 +1,23 @@
+# CSS Grid Layout # 
+
+Op dinsdag 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ```css
 .avatars{
     display: flex;
