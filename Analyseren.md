@@ -5,6 +5,9 @@ Aan het begin van de opdracht hebben we dit gemaakt zodat we duidelijk hebben wa
 
 # Mindmap funda # 
 
+Voor dat we aan de briefing hebben wij nog een mindmap gemaakt met een verschillende doelstellingen en ideeën voor onze debriefing. Ook hebben we hierin nog verschillende vragen opgeschreven die we kunnen stellen. Hieronder heb ik een foto geplaatst: 
+
+![PHOTO-2023-09-25-12-04-54](https://github.com/DamianR2004/the-client-website/assets/144007686/7e9a24e4-b057-48cb-abda-864c164d385b)
 
 
 
@@ -16,4 +19,11 @@ Aan het begin van de opdracht hebben we dit gemaakt zodat we duidelijk hebben wa
 
 [Debriefing Funda 2023](https://docs.google.com/document/d/13QpT-Xymnol-0blZH_ZopwMdZrR0uiAbwbhbddYljFA/edit)  
 
+
+# Trello Bord # 
+
+
+Hier heb ik mijn link van het trello bord. Ik doe deze opdracht individueel maar toch heb ik een trello bord aangemaakt. Dit heb ik gedaan omdat ik dan mijzelf er aan kan herinneren wat ik heb gedaan en wat ik moet doen. Ik heb aan het begin van de week wat kaartjes toegevoegd en deze kan ik altijd nog aanpassen mocht het nodig zijn. Ook heb ik de labels gesorteerd op de 5 elementen van de development life cycle.
+
+[Trello bord funda](https://trello.com/b/ia09oYMB/funda-project-sprint-1)
 
