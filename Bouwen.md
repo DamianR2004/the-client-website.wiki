@@ -36,23 +36,9 @@ terwijl 99% van de developers een spatie zou gebruiken, dus is het handig dat ik
 Ten slotte moet ik meer gebruik maken van de W3C validator. Nu doe ik dat ook al maar wel te weinig. Ook is het gebruik maken van deze validator erg handig aangezien ik dan snel alle fouten en suggesties binnen mijn code kan zien, en deze zo nodig kan aanpassen. Binnen de samenwerking is dit ook erg handig om te gebruiken aangezien je dan afspraken kan maken wie wat gaat aanpassen/verbeteren. 
 
 
+# CSS Challenge FLEX # 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+In deze CSS challenge hebben we geleerd om flex te gebruiken, voorheen kon ik dit niet. Door middel van flex heb ik het voor elkaar gekregen om mijn avatars naast elkaar te zetten i.p.v. boven elkaar. Hieronder heb ik dat stukje code neergezet: 
 
 
 ```css
