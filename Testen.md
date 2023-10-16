@@ -24,3 +24,15 @@ Tenslotte heb ik nog mijn code nog even laten valideren door de W3C checker. Hie
 <img width="1512" alt="Scherm­afbeelding 2023-10-11 om 12 29 56" src="https://github.com/DamianR2004/the-client-website/assets/144007686/b3c43a51-4a76-4df1-b0bb-c8a19486769f">
 
 
+# Feedback Funda #
+
+Donderdag (12 oktober) zijn we bij het Funda kantoor geweest. Hier hebben alle mensen die voor het Funda project hebben gekozen hun website laten zien. Daarop kregen wij allemaal wat feedback dat we kunnen gebruiken, hier is mijn feedback:
+
+Maak gebruik van lijsten
+Ik was mede doordat ik ziek was nog niet toe gekomen aan het maken van een lijst om huizen in op te slaan, ik heb nu enkel de favorieten pagina staan.
+Lijn alle items binnen de site
+De site is nog niet helemaal responsive dus als het op een anders scherm wordt geopend dan ziet het er niet mooi uit. De navigatiebalk en de person list zijn dit al wel.
+Maak de site wat voller
+Momenteel heb ik nog redelijk veel lege delen in mijn site staan die ik nog makkelijk kan opvullen, en het gebruik van de kleuren kan wat beter.
+Dus de dingen die ik de komende sprint ga aanpakken is de responsiveness, het toevoegen van lijsten en de site wat voller/speelser maken.
+
