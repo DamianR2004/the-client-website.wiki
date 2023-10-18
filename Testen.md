@@ -36,3 +36,31 @@ Maak de site wat voller
 Momenteel heb ik nog redelijk veel lege delen in mijn site staan die ik nog makkelijk kan opvullen, en het gebruik van de kleuren kan wat beter.
 Dus de dingen die ik de komende sprint ga aanpakken is de responsiveness, het toevoegen van lijsten en de site wat voller/speelser maken.
 
+
+#  A11Y Contrast test # 
+
+Hier heb ik de A11Y test neergezet voor mijn website, we moesten hier het contrast testen.
+Deze checklist voor het contrast bestaat uit 6 verschillende onderdelen waarvan ik er 4 gebruik. 
+Dat zijn deze 4:
+
+Check the contrast for all normal-sized text:
+
+Hier moest ik het contrast van de 'normal' sized tekst meten. Dit heb ik gedaan door middel van de Color Contrast Analyser. Hieruit bleek dat het contrastverschil tussen de tekst in de header en het oranje in de navbar niet goed is. In de main is het contrastverschil dan wel goed aangezien dit zwart op wit is. Dus over het algemeen is het nog niet goed.
+
+##  Check the contrast for all large-sized text. ## 
+
+Ik heb maar 1 keer gebruik gemaakt van de 'large' tekst en dit was wederom zwart op wit. Vandaar dat deze ook goed uit de A11Y test kwam.
+
+##  Check the contrast for all icons. ## 
+
+Hier heb ik even gekeken naar het contrast verschil van het Funda logo. Toen ik hem zag had ik al mijn twijfels en toen ik hem liet testen bleek deze ook niet goed te zijn. Dat komt omdat lichtblauw erg conflicteert met oranje. 
+
+##  Check the contrast of borders for input elements (text input, radio buttons, checkboxes, etc.). ##  
+
+Ten slotte heb ik mijn avatars, buttons en dialog nog getest. Hier kwam dit uit:
+
+Avatars: ik heb de 2 verschillende avatars binnen mijn site getest en deze kwamen beide goed uit de test. Dit komt omdat blauw en zwart op wit een goed contrast-verschil is. 
+
+Buttons en Dialog: ik heb ook nog de 'add-button' getest maar deze is ook zwart/wit. Vandaar dat deze ook aan de eisen voldoet. En hetzelfde geldt voor het dialog element.
+
+Dus over het algemeen is het contrastverschil op deze pagina goed. Maar ook is nog ruimte voor verbetering. Zo kan ik de kleuren binnen de header aanpassen en het logo iets aanpassen. Ook ga ik nog een grijs blok toevoegen zodat het contrast nog beter zichtbaar is. 
